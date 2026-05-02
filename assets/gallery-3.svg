@@ -1,0 +1,24 @@
+<svg width="900" height="1100" viewBox="0 0 900 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1100" rx="44" fill="url(#bg)"/>
+  <circle cx="710" cy="210" r="170" fill="#FFDFA3" fill-opacity="0.2"/>
+  <circle cx="160" cy="900" r="200" fill="#592A1E" fill-opacity="0.16"/>
+  <ellipse cx="450" cy="620" rx="310" ry="290" fill="#FBF4EC"/>
+  <ellipse cx="450" cy="620" rx="252" ry="252" fill="#F1DED0"/>
+  <ellipse cx="450" cy="620" rx="130" ry="160" fill="#F4E8DB"/>
+  <ellipse cx="450" cy="610" rx="92" ry="110" fill="#7A3E2C"/>
+  <ellipse cx="450" cy="600" rx="80" ry="92" fill="#A95C3B"/>
+  <ellipse cx="450" cy="590" rx="62" ry="66" fill="#D6945D"/>
+  <circle cx="350" cy="710" r="24" fill="#C54B45"/>
+  <circle cx="548" cy="690" r="24" fill="#C54B45"/>
+  <circle cx="580" cy="610" r="20" fill="#C54B45"/>
+  <ellipse cx="610" cy="546" rx="44" ry="18" transform="rotate(-28 610 546)" fill="#4E7C3A"/>
+  <ellipse cx="316" cy="564" rx="40" ry="16" transform="rotate(20 316 564)" fill="#4E7C3A"/>
+  <rect x="224" y="158" width="452" height="88" rx="24" fill="#3A221B" fill-opacity="0.48"/>
+  <text x="450" y="214" fill="#FFF7F1" font-family="Georgia, serif" font-size="42" text-anchor="middle">Dessert Moment</text>
+  <defs>
+    <linearGradient id="bg" x1="92" y1="64" x2="808" y2="1042" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5A2B1D"/>
+      <stop offset="1" stop-color="#C77A48"/>
+    </linearGradient>
+  </defs>
+</svg>

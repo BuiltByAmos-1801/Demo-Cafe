@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maison Ember | Fine Dining & Cafe</title>
+  <meta
+    name="description"
+    content="Maison Ember offers a premium dining experience with elegant flavors, warm hospitality, and a beautiful atmosphere."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home">
+        <span class="brand-mark">ME</span>
+        <span class="brand-copy">
+          <strong>Maison Ember</strong>
+          <small>Restaurant & Cafe</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Open navigation">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav">
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#reservation">Reservation</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Seasonal plates. Elevated comfort.</p>
+          <h1>Delicious Food, Great Experience</h1>
+          <p class="hero-text">
+            Discover a refined dining space where fire-kissed flavors, warm interiors, and thoughtful service come
+            together for memorable lunches, intimate dinners, and unhurried coffee moments.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#reservation">Book a Table</a>
+            <a class="btn btn-secondary" href="#menu">View Menu</a>
+          </div>
+
+          <div class="hero-notes">
+            <div>
+              <strong>4.9/5</strong>
+              <span>Guest rating</span>
+            </div>
+            <div>
+              <strong>Fresh Daily</strong>
+              <span>Locally sourced produce</span>
+            </div>
+            <div>
+              <strong>12pm - 11pm</strong>
+              <span>Open every day</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card hero-card-main">
+            <img src="assets/gallery-1.svg" alt="Elegant plated entree">
+          </div>
+          <div class="hero-card hero-card-accent">
+            <p>Chef's choice</p>
+            <strong>Smoked paprika risotto</strong>
+            <span>Creamy arborio, roasted mushrooms, parmesan crisp</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section section-spacing" id="menu">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Curated menu</p>
+          <h2>Crafted for slow dining and bold flavor</h2>
+          <p>
+            From signature starters to indulgent desserts, each plate is prepared with layered taste, elegant
+            presentation, and a touch of comfort.
+          </p>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card">
+            <h3>Signature Bites</h3>
+            <ul>
+              <li><span>Truffle Burrata Toast</span><strong>$14</strong></li>
+              <li><span>Charred Citrus Prawns</span><strong>$18</strong></li>
+              <li><span>Wild Herb Soup</span><strong>$11</strong></li>
+            </ul>
+          </article>
+
+          <article class="menu-card">
+            <h3>Main Plates</h3>
+            <ul>
+              <li><span>Rosemary Butter Chicken</span><strong>$24</strong></li>
+              <li><span>Smoked Paprika Risotto</span><strong>$22</strong></li>
+              <li><span>Grilled Sea Bass</span><strong>$29</strong></li>
+            </ul>
+          </article>
+
+          <article class="menu-card">
+            <h3>Sweet Finale</h3>
+            <ul>
+              <li><span>Burnt Vanilla Cheesecake</span><strong>$10</strong></li>
+              <li><span>Dark Cocoa Torte</span><strong>$12</strong></li>
+              <li><span>Caramel Fig Tart</span><strong>$11</strong></li>
+            </ul>
+          </article>
+
+          <article class="menu-card">
+            <h3>Crafted Sips</h3>
+            <ul>
+              <li><span>Saffron Latte</span><strong>$7</strong></li>
+              <li><span>House Cold Brew</span><strong>$6</strong></li>
+              <li><span>Spiced Berry Spritz</span><strong>$8</strong></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section section-spacing" id="gallery">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Gallery</p>
+          <h2>Food that looks as good as it tastes</h2>
+          <p>
+            A glimpse into the textures, warmth, and plated details that shape the Maison Ember experience.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <img src="assets/gallery-1.svg" alt="Plated gourmet main dish">
+            <figcaption>Wood-fired entree with herb finish</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="assets/gallery-2.svg" alt="Cafe beverage and pastry">
+            <figcaption>Signature coffee with fresh pastry pairing</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="assets/gallery-3.svg" alt="Dessert plate with fruit garnish">
+            <figcaption>Artful desserts made for lingering evenings</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section section-spacing" id="about">
+      <div class="container about-grid">
+        <div class="about-panel">
+          <p class="eyebrow">Our story</p>
+          <h2>A neighborhood table with a fine dining soul</h2>
+          <p>
+            Maison Ember began as a small cafe inspired by slow evenings, shared plates, and the comforting aroma of
+            food prepared over open flame. Over time, it grew into a restaurant where modern recipes meet timeless
+            hospitality.
+          </p>
+          <p>
+            Today, every service is shaped by seasonal ingredients, careful plating, and a belief that great dining
+            should feel both elegant and welcoming.
+          </p>
+        </div>
+
+        <div class="about-highlight">
+          <div class="highlight-card">
+            <span>Since 2014</span>
+            <strong>Rooted in warmth, refined with craft</strong>
+            <p>Private dining, chef specials, hand-finished desserts, and coffee roasted for the house.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reservation-section section-spacing" id="reservation">
+      <div class="container reservation-grid">
+        <div class="reservation-copy">
+          <p class="eyebrow">Reserve your table</p>
+          <h2>Plan your next lunch, dinner, or coffee date</h2>
+          <p>
+            Reserve in seconds and let us prepare the perfect setting for your visit. Ideal for date nights, family
+            dinners, and relaxed weekend catch-ups.
+          </p>
+        </div>
+
+        <form class="reservation-form" id="reservation-form">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your full name" required>
+          </label>
+          <label>
+            Date
+            <input type="date" name="date" required>
+          </label>
+          <label>
+            Time
+            <input type="time" name="time" required>
+          </label>
+          <button class="btn btn-primary" type="submit">Book a Table</button>
+          <p class="form-message" id="form-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="contact-section section-spacing" id="contact">
+      <div class="container contact-grid">
+        <div class="section-heading contact-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Visit Maison Ember</h2>
+          <p>Drop by for brunch, stay for dessert, and enjoy an atmosphere designed around comfort and style.</p>
+        </div>
+
+        <div class="contact-card">
+          <div>
+            <span>Location</span>
+            <strong>28 Amber Lane, Downtown Avenue</strong>
+          </div>
+          <div>
+            <span>Phone</span>
+            <strong>(555) 123-9087</strong>
+          </div>
+          <div>
+            <span>Hours</span>
+            <strong>Mon - Sun | 12:00 PM - 11:00 PM</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>Maison Ember Restaurant & Cafe</p>
+      <p>Elegant dining, warm hospitality, unforgettable flavor.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,589 @@
+:root {
+  --bg: #f6efe7;
+  --bg-soft: #fff9f3;
+  --surface: rgba(255, 249, 243, 0.72);
+  --surface-strong: #fffaf5;
+  --text: #2f1d16;
+  --muted: #6d5447;
+  --primary: #b85e3c;
+  --primary-deep: #8f4125;
+  --accent: #d8a14d;
+  --line: rgba(95, 57, 39, 0.12);
+  --shadow: 0 24px 60px rgba(64, 33, 20, 0.14);
+  --radius-xl: 32px;
+  --radius-lg: 24px;
+  --radius-md: 18px;
+  --container: min(1120px, calc(100% - 2rem));
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top left, rgba(216, 161, 77, 0.24), transparent 28%),
+    radial-gradient(circle at 85% 10%, rgba(184, 94, 60, 0.18), transparent 24%),
+    linear-gradient(180deg, #fcf7f1 0%, var(--bg) 42%, #f4ece3 100%);
+}
+
+img {
+  display: block;
+  width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.container {
+  width: var(--container);
+  margin: 0 auto;
+}
+
+.section-spacing {
+  padding: 5.5rem 0;
+}
+
+.eyebrow {
+  margin: 0 0 0.9rem;
+  color: var(--primary-deep);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.section-heading {
+  max-width: 680px;
+  margin-bottom: 2.5rem;
+}
+
+.section-heading h2,
+.hero-copy h1,
+.about-panel h2,
+.reservation-copy h2 {
+  margin: 0;
+  font-family: "Cormorant Garamond", serif;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+}
+
+.section-heading h2,
+.about-panel h2,
+.reservation-copy h2 {
+  font-size: clamp(2.4rem, 4vw, 4rem);
+}
+
+.section-heading p:last-child,
+.hero-text,
+.about-panel p,
+.reservation-copy p,
+.contact-heading p {
+  color: var(--muted);
+  line-height: 1.75;
+  font-size: 1rem;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  backdrop-filter: blur(18px);
+  background: rgba(252, 247, 241, 0.7);
+  border-bottom: 1px solid rgba(95, 57, 39, 0.08);
+}
+
+.nav-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 82px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--primary) 0%, #d28b52 100%);
+  box-shadow: 0 10px 24px rgba(184, 94, 60, 0.32);
+}
+
+.brand-copy {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-copy strong {
+  font-size: 1.08rem;
+}
+
+.brand-copy small {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.site-nav a {
+  position: relative;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.site-nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -0.4rem;
+  width: 100%;
+  height: 2px;
+  border-radius: 999px;
+  transform: scaleX(0);
+  transform-origin: left;
+  background: var(--primary);
+  transition: transform 0.25s ease;
+}
+
+.site-nav a:hover::after,
+.site-nav a:focus-visible::after {
+  transform: scaleX(1);
+}
+
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.nav-toggle span {
+  width: 28px;
+  height: 2px;
+  border-radius: 999px;
+  background: var(--text);
+}
+
+.hero-section {
+  padding: 4.5rem 0 3.5rem;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.hero-copy h1 {
+  font-size: clamp(3.6rem, 8vw, 6.4rem);
+  max-width: 9ch;
+}
+
+.hero-text {
+  max-width: 58ch;
+  margin: 1.4rem 0 0;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0 1.45rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
+  font-weight: 700;
+}
+
+.btn:hover,
+.btn:focus-visible {
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  color: #fff;
+  background: linear-gradient(135deg, var(--primary) 0%, #cf8750 100%);
+  box-shadow: 0 16px 30px rgba(184, 94, 60, 0.24);
+}
+
+.btn-secondary {
+  color: var(--text);
+  border-color: rgba(95, 57, 39, 0.14);
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.hero-notes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 2.6rem;
+}
+
+.hero-notes div {
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.56);
+}
+
+.hero-notes strong,
+.contact-card strong {
+  display: block;
+  font-size: 1rem;
+}
+
+.hero-notes span,
+.contact-card span {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.hero-visual {
+  position: relative;
+  min-height: 560px;
+}
+
+.hero-card {
+  position: absolute;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.hero-card-main {
+  inset: 0 3rem 4.8rem 0;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+.hero-card-main img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-card-accent {
+  right: 0;
+  bottom: 0;
+  width: min(320px, 72%);
+  padding: 1.4rem;
+  color: #fff6ef;
+  background: linear-gradient(145deg, rgba(67, 29, 17, 0.92), rgba(128, 63, 39, 0.9));
+}
+
+.hero-card-accent p,
+.hero-card-accent span {
+  margin: 0;
+  color: rgba(255, 246, 239, 0.78);
+}
+
+.hero-card-accent strong {
+  display: block;
+  margin: 0.55rem 0;
+  font-size: 1.3rem;
+}
+
+.menu-grid,
+.gallery-grid {
+  display: grid;
+  gap: 1.4rem;
+}
+
+.menu-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.menu-card,
+.gallery-card,
+.about-panel,
+.highlight-card,
+.reservation-form,
+.contact-card {
+  border: 1px solid rgba(95, 57, 39, 0.1);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  backdrop-filter: blur(16px);
+  box-shadow: var(--shadow);
+}
+
+.menu-card {
+  padding: 1.7rem;
+}
+
+.menu-card h3 {
+  margin: 0 0 1.3rem;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 2rem;
+}
+
+.menu-card ul {
+  display: grid;
+  gap: 1rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.menu-card li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px dashed rgba(95, 57, 39, 0.18);
+}
+
+.menu-card li:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.menu-card li span {
+  color: var(--muted);
+}
+
+.gallery-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.gallery-card {
+  overflow: hidden;
+}
+
+.gallery-card img {
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.gallery-card figcaption {
+  padding: 1rem 1.2rem 1.3rem;
+  font-weight: 600;
+}
+
+.about-grid,
+.reservation-grid,
+.contact-grid {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+
+.about-grid,
+.reservation-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.about-panel,
+.highlight-card,
+.reservation-form,
+.contact-card {
+  padding: 2rem;
+}
+
+.highlight-card {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #fff6ef;
+  background:
+    radial-gradient(circle at top right, rgba(216, 161, 77, 0.2), transparent 30%),
+    linear-gradient(160deg, #5f2e1e 0%, #ad613e 100%);
+}
+
+.highlight-card span {
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.74rem;
+  color: rgba(255, 246, 239, 0.72);
+}
+
+.highlight-card strong {
+  margin: 0.7rem 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 2.2rem;
+  line-height: 1;
+}
+
+.highlight-card p {
+  margin: 0;
+  line-height: 1.75;
+  color: rgba(255, 246, 239, 0.82);
+}
+
+.reservation-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.reservation-form label {
+  display: grid;
+  gap: 0.45rem;
+  font-weight: 600;
+}
+
+.reservation-form input {
+  min-height: 52px;
+  padding: 0.9rem 1rem;
+  border: 1px solid rgba(95, 57, 39, 0.14);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.85);
+  color: var(--text);
+}
+
+.reservation-form input:focus {
+  outline: 2px solid rgba(184, 94, 60, 0.18);
+  border-color: var(--primary);
+}
+
+.form-message {
+  min-height: 1.5rem;
+  margin: 0;
+  color: var(--primary-deep);
+  font-weight: 600;
+}
+
+.contact-grid {
+  grid-template-columns: 0.95fr 1.05fr;
+}
+
+.contact-card {
+  display: grid;
+  gap: 1.4rem;
+}
+
+.site-footer {
+  padding: 1.5rem 0 2.5rem;
+}
+
+.footer-wrap {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid rgba(95, 57, 39, 0.12);
+  color: var(--muted);
+  flex-wrap: wrap;
+}
+
+@media (max-width: 980px) {
+  .hero-grid,
+  .about-grid,
+  .reservation-grid,
+  .contact-grid,
+  .menu-grid,
+  .gallery-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .hero-grid,
+  .about-grid,
+  .reservation-grid,
+  .contact-grid {
+    align-items: stretch;
+  }
+
+  .hero-visual {
+    min-height: 480px;
+  }
+
+  .hero-notes {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .section-spacing {
+    padding: 4rem 0;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .site-nav {
+    position: absolute;
+    top: calc(100% + 0.75rem);
+    right: 1rem;
+    left: 1rem;
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem;
+    border: 1px solid rgba(95, 57, 39, 0.1);
+    border-radius: 20px;
+    background: rgba(255, 249, 243, 0.98);
+    box-shadow: var(--shadow);
+  }
+
+  .site-nav.is-open {
+    display: flex;
+  }
+
+  .hero-grid,
+  .about-grid,
+  .reservation-grid,
+  .contact-grid,
+  .menu-grid,
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-section {
+    padding-top: 2.5rem;
+  }
+
+  .hero-visual {
+    min-height: 390px;
+  }
+
+  .hero-card-main {
+    inset: 0 1.4rem 4.5rem 0;
+  }
+
+  .hero-card-accent {
+    width: min(280px, 84%);
+  }
+
+  .footer-wrap {
+    flex-direction: column;
+  }
+}

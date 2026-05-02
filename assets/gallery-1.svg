@@ -1,0 +1,23 @@
+<svg width="900" height="1100" viewBox="0 0 900 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1100" rx="44" fill="url(#bg)"/>
+  <circle cx="720" cy="180" r="160" fill="#D9A34E" fill-opacity="0.28"/>
+  <circle cx="160" cy="920" r="220" fill="#8D4328" fill-opacity="0.2"/>
+  <ellipse cx="450" cy="610" rx="300" ry="300" fill="#FBF4ED"/>
+  <ellipse cx="450" cy="610" rx="262" ry="262" fill="#F1E0D3"/>
+  <ellipse cx="450" cy="610" rx="192" ry="192" fill="#F8F1E9"/>
+  <ellipse cx="450" cy="610" rx="160" ry="110" fill="#C96F43"/>
+  <ellipse cx="450" cy="610" rx="138" ry="92" fill="#E18752"/>
+  <ellipse cx="402" cy="585" rx="44" ry="20" transform="rotate(-15 402 585)" fill="#46743F"/>
+  <ellipse cx="508" cy="642" rx="48" ry="22" transform="rotate(18 508 642)" fill="#3A6234"/>
+  <ellipse cx="470" cy="562" rx="28" ry="12" transform="rotate(35 470 562)" fill="#F7C96B"/>
+  <ellipse cx="560" cy="580" rx="40" ry="24" transform="rotate(25 560 580)" fill="#E8B453"/>
+  <ellipse cx="356" cy="646" rx="34" ry="20" transform="rotate(-18 356 646)" fill="#E8B453"/>
+  <rect x="250" y="172" width="400" height="92" rx="24" fill="#321D17" fill-opacity="0.5"/>
+  <text x="450" y="228" fill="#FFF7F1" font-family="Georgia, serif" font-size="44" text-anchor="middle">Signature Plate</text>
+  <defs>
+    <linearGradient id="bg" x1="83" y1="52" x2="815" y2="1055" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6F3522"/>
+      <stop offset="1" stop-color="#D38C52"/>
+    </linearGradient>
+  </defs>
+</svg>
